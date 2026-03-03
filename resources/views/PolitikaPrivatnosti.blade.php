@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politika privatnosti | Rent-a-Car Hrvatska</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Politika Privatnosti</h1>
+        <nav> 
+            <a href="welcome">Početna</a> 
+            <a href="Projekt_upit">Upit</a> 
+            <a href="UvjetiKoristenja">Uvijeti korištenja</a> 
+            <a href="PolitikaPrivatnosti">Politika privatnosti</a>
+           </nav> 
+    </header>
+        <h2>1. Uvod</h2>
+        <p>Vaša privatnost nam je važna. Ova politika privatnosti objašnjava kako prikupljamo, koristimo i štitimo vaše osobne podatke kada koristite našu web stranicu ili aplikaciju.
+</p>
+        <h2>2. Koje podatke prikupljamo</h2>
+        <p>Možemo prikupljati sljedeće informacije:</p>
+        <ul>
+            <li>Ime i prezime</li>
+            <li>Kontakt informacije (e-mail, broj telefona)</li>
+            <li>IP adresa i podaci o uređaju</li>
+            <li>Ponašanje na stranici (kolačići, analitika)</li>
+        </ul>
+        <h2>3. Kako koristimo vaše podatke</h2>
+        <p>Vaše podatke koristimo u sljedeće svrhe:</p>
+        <ul>
+            <li>Za pružanje i unapređenje naših usluga</li>
+            <li>Za komunikaciju s korisnicima</li>
+            <li>Za pravne i sigurnosne svrhe</li>
+        </ul>
+        <h2>4. Dijeljenje podataka</h2>
+        <p>Vaši podaci neće biti prodani, iznajmljeni ili dijeljeni s trećim stranama bez vašeg pristanka, osim ako je to zakonom propisano.</p>
+  
+
+   
+        <h2>5. Sigurnost</h2>
+        <p>Poduzimamo razumne tehničke i organizacijske mjere kako bismo zaštitili vaše podatke od neovlaštenog pristupa, gubitka ili zloupotrebe.</p>
+
+
+   
+        <h2>6. Vaša prava</h2>
+        <p>Imate pravo na pristup, ispravak ili brisanje svojih podataka. Također možete zatražiti ograničenje obrade ili prigovoriti na obradu podataka.</p>
+   
+
+   
+        <h2>7. Kontakt</h2>
+        <p>Ako imate pitanja ili zahtjeve u vezi s privatnošću, kontaktirajte nas putem e-maila: <a href="mailto:kontakt@primjer.com">kontakt@primjer.com</a>.</p>
+    <footer>
+        &copy; 2025 Rent-a-Car Hrvatska. Sva prava pridržana.
+    </footer>
+
+</body>
+</html>
