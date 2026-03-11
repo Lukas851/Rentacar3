@@ -12,10 +12,11 @@
     <header>
         <h1>Pretraživanje Rent a Car usluga u Hrvatskoj</h1>
         <nav> 
-            <a href="welcome">Početna</a> 
+            <a href="/">Početna</a> 
             <a href="Projekt_upit">Upit</a> 
             <a href="UvjetiKoristenja">Uvijeti korištenja</a> 
             <a href="PolitikaPrivatnosti">Politika privatnosti</a>
+            <a href="Registracija">Registracija</a>
            </nav> 
            
     </header>
@@ -62,6 +63,15 @@
         <div id="results-list"></div>
     </div>
     <h6>
+        @if(isset($posts) && $posts->count())
+ @foreach($posts as $post)
+ <h2>{{ $post->title }}</h2>
+ <p>Autor: {{ $post->user->name }}</p>
+ <hr>
+ @endforeach
+@else
+ <p>Nema postova u bazi.</p>
+@endif
     <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
     <script src="index.js"></script>
     </h6>

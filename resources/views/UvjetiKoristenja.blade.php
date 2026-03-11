@@ -11,7 +11,7 @@
 <header>
   <h1>Uvjeti korištenja</h1>
   <nav> 
-    <a href="welcome">Početna</a> 
+    <a href="/">Početna</a> 
     <a href="Projekt_upit">Upit</a> 
     <a href="UvjetiKoristenja">Uvijeti korištenja</a> 
     <a href="PolitikaPrivatnosti">Politika privatnosti</a>
